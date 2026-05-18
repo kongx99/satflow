@@ -1,0 +1,10 @@
+node_modules/
+.env
+*.sqlite
+*.db
+.DS_Store
+Thumbs.db
+.cache/
+dist/
+build/
+npm-debug.log*
